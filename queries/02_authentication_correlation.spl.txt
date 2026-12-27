@@ -1,0 +1,5 @@
+index=windows EventCode IN (4624, 4625)
+TargetUserName="jsmith"
+Computer="WS-104"
+| table _time EventCode Computer TargetUserName IpAddress LogonType Status SubStatus
+| sort 0 _time
